@@ -1,1 +1,1 @@
-Welcome to the thug wiki!
+Welcome to the Thug wiki!
