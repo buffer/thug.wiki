@@ -1,6 +1,4 @@
-[[_TOC_]]
-
-## Overview: running Thug in Python virtualenv on Debian Wheezy
+### Overview: running Thug in Python virtualenv on Debian Wheezy
 
 Some users may wish to operate Thug from a Python virtual environment. This can be accomplished easily under Debian _testing_ (at time of writing, Wheezy), which includes a default Python 2.7 environment.
 
