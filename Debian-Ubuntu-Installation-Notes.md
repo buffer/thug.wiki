@@ -28,6 +28,7 @@ The following requirements file works for installing Python module dependencies 
     pefile
     chardet
     httplib2
+    boost
     cssutils
     zope.interface
     # pinned to Python 2.x compatible release
