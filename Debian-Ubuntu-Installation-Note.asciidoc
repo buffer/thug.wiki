@@ -26,9 +26,7 @@ sudo python setup.py build
 
 sudo python setup.py install
 
-sudo easy_install beautifulsoup4
-
-sudo easy_install html5lib
+sudo easy_install beautifulsoup4 html5lib pefile chardet httplib2 cssutils zope.interface
 
 cd /tmp/
 
@@ -53,16 +51,6 @@ cd pylibemu
 sudo python setup.py build
 
 sudo python setup.py install
-
-sudo easy_install pefile
-
-sudo easy_install chardet
-
-sudo easy_install httplib2
-
-sudo easy_install cssutils
-
-sudo easy_install zope.interface
 
 sudo apt-get install mongodb
 
