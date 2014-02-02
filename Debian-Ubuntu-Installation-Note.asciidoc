@@ -1,6 +1,6 @@
 **Install Steps**
 
-cd /opt/
+<cd /opt/>
 
 sudo apt-get install git subversion build-essential libboost-python-dev libboost-all-dev
 
